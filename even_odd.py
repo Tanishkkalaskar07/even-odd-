@@ -1,8 +1,8 @@
-# even_odd.py
+# Even Odd Program using Python
 
-number = int(input("Enter a number: "))
+num = int(input("Enter a number: "))
 
-if number % 2 == 0:
-    print("The number is Even")
+if num % 2 == 0:
+    print("Even number")
 else:
-    print("The number is Odd")
+    print("Odd number")
